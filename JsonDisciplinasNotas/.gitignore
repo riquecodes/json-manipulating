@@ -1,0 +1,51 @@
+# Build results
+bin/
+obj/
+out/
+release/
+debug/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.JsonDisciplinasNotas.slnx/FileContentIndex
+
+# Logs
+*.log
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET / Config
+appsettings.Development.json
+
+# Cache
+*.cache
+*.db
+*.opendb
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+.nuget/
+packages/
+*.snupkg
+
+# Others
+*.DS_Store
+Thumbs.db
+
+# Publish output
+publish/
